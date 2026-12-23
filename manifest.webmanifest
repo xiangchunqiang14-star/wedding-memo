@@ -1,0 +1,11 @@
+{
+  "name": "婚礼备忘录",
+  "short_name": "婚礼备忘录",
+  "lang": "zh-CN",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f5f3ef",
+  "theme_color": "#17191d",
+  "description": "婚礼摄影工作室档期、订单、团队排班与收款管理"
+}
